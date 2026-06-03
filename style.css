@@ -293,7 +293,9 @@ html, body {
     transform-origin: 50% 90%;
     animation: flicker 1s ease-in-out infinite;
 }
-
+section{
+    background-color: #580803;
+}
 @keyframes flicker {
     0% {
         box-shadow: 
